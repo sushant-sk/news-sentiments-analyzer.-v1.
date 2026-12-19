@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.space-build/
+app.db
+*.db
+.env
+.env.*
+!.env.example
+audits/
+.harness/
+*.log
